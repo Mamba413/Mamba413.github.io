@@ -9,8 +9,10 @@ nav_order: 6
 
 Teaching @ Birmingham
 
-- ST 2025-2026: Statistics
-- ST 2025-2026: Linear Algebra and Linear Programming
+- ST 2026-2027: Deep Learning and Neural Network
+- WT 2026-2027: Mathematics and Research Skill
+- WT 2025-2026: Statistics
+- WT 2025-2026: Linear Algebra and Linear Programming
 
 Teaching @ LSE
 
