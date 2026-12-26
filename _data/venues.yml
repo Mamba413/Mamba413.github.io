@@ -27,6 +27,10 @@
   url: "https://www.jstatsoft.org/"
   color: "#cab2d6"
 
+"CSDA":
+  url: "https://www.sciencedirect.com/journal/computational-statistics-and-data-analysis"
+  color: "#cab2d6"
+
 ## Conference ###
 "ICML":
   url: https://icml.cc/
